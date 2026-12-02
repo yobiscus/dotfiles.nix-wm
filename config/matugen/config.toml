@@ -14,6 +14,11 @@ input_path = '~/.config/matugen/templates/kitty-colors.conf'
 output_path = '~/.config/kitty/colors-matugen.conf'
 post_hook = 'pkill -SIGUSR1 kitty'
 
+[templates.herdr]
+input_path = '~/.config/matugen/templates/herdr-focus.json'
+output_path = '~/.config/herdr-app/themes/focus.json'
+post_hook = 'python3 ~/.dotfiles/config/herdr-app/focus-opaque-theme.py ~/.config/herdr-app/themes/focus.json'
+
 [templates.p10k]
 input_path = '~/.config/matugen/templates/p10k-colors.zsh'
 output_path = '~/.config/zsh/p10k-colors.zsh'
