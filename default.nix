@@ -14,6 +14,7 @@
 
   home.packages = [
     (pkgs.callPackage gome { })
+    pkgs.anki
     pkgs.blueman
     pkgs.bluez
     pkgs.gimp
