@@ -7,6 +7,7 @@ hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(programs.menu))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(programs.fileManager))
 hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(programs.browser))
 hl.bind(mainMod .. " + G", hl.dsp.exec_cmd("gome open"))
+hl.bind(mainMod .. " + Y", hl.dsp.exec_cmd("python3 ~/.dotfiles/scripts/wallpaper.py"))
 
 -- Screenshots. SHIFT captures an output; CTRL saves to a file.
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("hyprshot -m region -m active --clipboard-only"))
