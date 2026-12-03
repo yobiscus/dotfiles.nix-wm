@@ -10,7 +10,6 @@
     "#a39ec4", "#c49ec4", "#9ec3c4", "#e7e7e7"
   ],
   "colors": {
-    "background": "{{colors.surface.default.hex}}00",
     "canvas": "{{colors.surface.default.hex}}33",
     "chrome": "{{colors.surface_container_low.default.hex}}e6",
     "surface": "{{colors.surface_container.default.hex}}eb",

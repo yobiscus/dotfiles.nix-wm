@@ -17,7 +17,7 @@ post_hook = 'pkill -x -SIGUSR1 kitty || [ "$?" -eq 1 ]'
 [templates.herdr]
 input_path = '~/.config/matugen/templates/herdr-focus.json'
 output_path = '~/.config/herdr-app/themes/focus.json'
-post_hook = 'python3 ~/.dotfiles/config/herdr-app/focus-opaque-theme.py ~/.config/herdr-app/themes/focus.json'
+post_hook = 'python3 ~/.dotfiles/config/herdr-app/generate-focus-theme.py ~/.config/herdr-app --refresh-layout'
 
 [templates.p10k]
 input_path = '~/.config/matugen/templates/p10k-colors.zsh'
