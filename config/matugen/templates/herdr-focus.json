@@ -13,7 +13,7 @@
     "canvas": "{{colors.surface.default.hex}}33",
     "chrome": "{{colors.surface_container_low.default.hex}}e6",
     "surface": "{{colors.surface_container.default.hex}}eb",
-    "raised": "{{colors.surface.default.hex}}d1",
+    "raised": "{{colors.surface.default.hex}}60",
     "popover": "{{colors.surface_container.default.hex}}d9",
     "toolbar_hover": "{{colors.surface_container_high.default.hex}}",
     "foreground": "{{colors.on_surface.default.hex}}",
