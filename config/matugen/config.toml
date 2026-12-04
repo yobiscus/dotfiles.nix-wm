@@ -29,5 +29,5 @@ output_path = '~/.config/tmux/colors-matugen.conf'
 
 [templates.waybar]
 input_path = '~/.config/matugen/templates/waybar-colors.css'
+# Waybar watches this imported stylesheet and applies changes in place.
 output_path = '~/.config/waybar/colors.css'
-post_hook = '~/.dotfiles/scripts/waybar.sh reload'
