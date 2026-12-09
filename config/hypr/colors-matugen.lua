@@ -7,9 +7,9 @@ return {
 
     error_container = "rgba(93000aff)",
 
-    inverse_on_surface = "rgba(303031ff)",
+    inverse_on_surface = "rgba(2f3131ff)",
 
-    inverse_primary = "rgba(4a6269ff)",
+    inverse_primary = "rgba(496366ff)",
 
     inverse_surface = "rgba(e3e2e2ff)",
 
@@ -19,63 +19,63 @@ return {
 
     on_error_container = "rgba(ffdad6ff)",
 
-    on_primary = "rgba(1c343aff)",
+    on_primary = "rgba(1a3437ff)",
 
-    on_primary_container = "rgba(a2bbc3ff)",
+    on_primary_container = "rgba(ffffffff)",
 
-    on_primary_fixed = "rgba(051f24ff)",
+    on_primary_fixed = "rgba(031f22ff)",
 
-    on_primary_fixed_variant = "rgba(334a51ff)",
+    on_primary_fixed_variant = "rgba(314b4eff)",
 
-    on_secondary = "rgba(293234ff)",
+    on_secondary = "rgba(283233ff)",
 
-    on_secondary_container = "rgba(d8e2e5ff)",
+    on_secondary_container = "rgba(d8e2e3ff)",
 
-    on_secondary_fixed = "rgba(141d1fff)",
+    on_secondary_fixed = "rgba(141d1eff)",
 
-    on_secondary_fixed_variant = "rgba(3f484bff)",
+    on_secondary_fixed_variant = "rgba(3f494aff)",
 
     on_surface = "rgba(e3e2e2ff)",
 
-    on_surface_variant = "rgba(c2c7c9ff)",
+    on_surface_variant = "rgba(c1c8c8ff)",
 
-    on_tertiary = "rgba(422b1aff)",
+    on_tertiary = "rgba(442a1dff)",
 
-    on_tertiary_container = "rgba(d4b098ff)",
+    on_tertiary_container = "rgba(ffffffff)",
 
-    on_tertiary_fixed = "rgba(2a1707ff)",
+    on_tertiary_fixed = "rgba(2c160aff)",
 
-    on_tertiary_fixed_variant = "rgba(5b412eff)",
+    on_tertiary_fixed_variant = "rgba(5d4031ff)",
 
-    outline = "rgba(8c9294ff)",
+    outline = "rgba(8b9293ff)",
 
-    outline_variant = "rgba(42484aff)",
+    outline_variant = "rgba(414849ff)",
 
-    primary = "rgba(b1cbd2ff)",
+    primary = "rgba(b0cccfff)",
 
-    primary_container = "rgba(162e34ff)",
+    primary_container = "rgba(466063ff)",
 
-    primary_fixed = "rgba(cde7efff)",
+    primary_fixed = "rgba(cbe8ebff)",
 
-    primary_fixed_dim = "rgba(b1cbd2ff)",
+    primary_fixed_dim = "rgba(b0cccfff)",
 
     scrim = "rgba(000000ff)",
 
-    secondary = "rgba(bfc8cbff)",
+    secondary = "rgba(bec8caff)",
 
-    secondary_container = "rgba(3f484bff)",
+    secondary_container = "rgba(3f494aff)",
 
-    secondary_fixed = "rgba(dbe4e7ff)",
+    secondary_fixed = "rgba(dae4e6ff)",
 
-    secondary_fixed_dim = "rgba(bfc8cbff)",
+    secondary_fixed_dim = "rgba(bec8caff)",
 
     shadow = "rgba(000000ff)",
 
-    source_color = "rgba(162e34ff)",
+    source_color = "rgba(466063ff)",
 
     surface = "rgba(121414ff)",
 
-    surface_bright = "rgba(38393aff)",
+    surface_bright = "rgba(383939ff)",
 
     surface_container = "rgba(1f2020ff)",
 
@@ -83,22 +83,22 @@ return {
 
     surface_container_highest = "rgba(343535ff)",
 
-    surface_container_low = "rgba(1b1c1cff)",
+    surface_container_low = "rgba(1a1c1cff)",
 
     surface_container_lowest = "rgba(0d0e0fff)",
 
     surface_dim = "rgba(121414ff)",
 
-    surface_tint = "rgba(b1cbd2ff)",
+    surface_tint = "rgba(b0cccfff)",
 
-    surface_variant = "rgba(42484aff)",
+    surface_variant = "rgba(414849ff)",
 
-    tertiary = "rgba(e4bfa6ff)",
+    tertiary = "rgba(e7beaaff)",
 
-    tertiary_container = "rgba(3c2615ff)",
+    tertiary_container = "rgba(745545ff)",
 
-    tertiary_fixed = "rgba(ffdcc4ff)",
+    tertiary_fixed = "rgba(ffdbcaff)",
 
-    tertiary_fixed_dim = "rgba(e4bfa6ff)",
+    tertiary_fixed_dim = "rgba(e7beaaff)",
 
 }
