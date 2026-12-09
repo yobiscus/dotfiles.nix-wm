@@ -1,5 +1,8 @@
 [config]
 
+[config.custom_colors]
+ansi_green = { color = "#56864f", blend = true }
+
 [templates.hyprland]
 input_path = '~/.config/matugen/templates/hyprland-colors.lua'
 output_path = '~/.config/hypr/colors-matugen.lua'
